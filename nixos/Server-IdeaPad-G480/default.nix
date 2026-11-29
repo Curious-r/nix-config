@@ -7,7 +7,6 @@
 }:
 {
   imports = [
-    ../common/core
     ../common/optional/nix/substituters/mainland.nix
     ../common/optional/boot/plymouth.nix
     ../common/optional/kmscon.nix

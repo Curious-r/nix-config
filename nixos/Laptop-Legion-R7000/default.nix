@@ -7,7 +7,6 @@
 }:
 {
   imports = [
-    ../common/core
     ../common/optional/nix/substituters/mainland.nix
     # ../common/optional/nix/substituters/g480.nix
     ../common/optional/preservation/curious/desktop.nix

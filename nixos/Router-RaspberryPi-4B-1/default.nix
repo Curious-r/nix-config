@@ -7,7 +7,6 @@
 }:
 {
   imports = [
-    ../common/core
     ../common/optional/nix/substituters/mainland.nix
     ../common/optional/docker/basic.nix
     ../common/optional/docker/registry-mirrors/mainland.nix
