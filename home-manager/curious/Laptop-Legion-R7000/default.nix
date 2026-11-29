@@ -32,7 +32,7 @@
 
     ../common/optional/gh.nix
 
-    ../common/optional/openscad.nix
+    # ../common/optional/openscad.nix
     ../common/optional/obs-studio.nix
 
     ../common/optional/rclone.nix
@@ -43,8 +43,6 @@
 
     ../common/optional/mangohud.nix
 
-    # ../common/optional/cc-switch-cli.nix
-    # ../common/optional/command-code.nix
     ../common/optional/antigravity-cli.nix
   ];
   home.stateVersion = "26.11";
