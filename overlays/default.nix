@@ -1,6 +1,23 @@
 {
   curious = import "${(import ../npins).curious}/overlay.nix";
 
+  ccicnce113424 =
+    final: _prev:
+    let
+      packages = import "${(import ../npins).ccicnce113424}/pkgs" {
+        pkgs = final;
+      };
+    in
+    {
+      ccicnce113424 = {
+        inherit (packages)
+          honk-core
+          doona-web
+          doona-lite
+          ;
+      };
+    };
+
   # This one brings our custom packages from the 'pkgs' directory.
   # Note: use `final` directly, NOT `final.pkgs`. nixpkgs has a
   # self-reference `pkgs.pkgs = pkgs` for historical compatibility, so

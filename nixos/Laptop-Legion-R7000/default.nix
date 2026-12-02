@@ -26,8 +26,10 @@
     ../common/optional/desktop/discrete/cursors.nix
     ../common/optional/desktop/discrete/icon.nix
     ../common/optional/input-method.nix
-    ../common/optional/daed.nix
-    ../common/optional/preservation/daed.nix
+    # ../common/optional/daed.nix
+    # ../common/optional/preservation/daed.nix
+    ../common/optional/honk.nix
+    ../common/optional/preservation/honk.nix
     ../common/optional/steam.nix
     ../common/optional/vaultix/curious/ssh.nix
     ../common/optional/vaultix/curious/git.nix

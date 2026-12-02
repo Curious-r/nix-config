@@ -7,4 +7,6 @@
   daed = import ./daed.nix;
   ddns-go = import ./ddns-go.nix;
   sprout = import ./sprout.nix;
+
+  honk-core = import "${(import ../../npins).ccicnce113424}/modules/honk-core.nix";
 }
