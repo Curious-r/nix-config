@@ -18,7 +18,38 @@
             content = "docker*,cs-*";
           };
 
-          # 替换插槽 2：节点分组（全地区 + 倍率分层 + 协议分层）
+          # 替换插槽 2：DNS upstream
+          "b68a2a36b9ff7c18ef6e20ff0cb4ecf368e0c93b5311e2e7c12d3acb154cdcee" = {
+            order = 2;
+            content = ''
+              default: 'https://223.5.5.5/dns-query?tls_server_name=dns.alidns.com' -> direct
+              remote: 'https://8.8.8.8/dns-query?tls_server_name=dns.google' -> proxy
+              local: 'udp://127.0.0.1:53' -> direct
+            '';
+          };
+
+          # 替换插槽 3：DNS routing request
+          "f7a344ca76bd62e214b6c8746dde945c813719afc66cc50273a284ae1e3bf0cb" = {
+            order = 2;
+            content = ''
+              qname(suffix: googleapis.cn, suffix: xn--ngstr-lra8j.com) -> remote
+              qname(geosite: private) -> local
+              qname(geosite: cn, geosite: microsoft@cn, geosite: apple@cn) -> default
+              qname(geosite: geolocation-!cn) -> remote
+              fallback: remote
+            '';
+          };
+
+          # 替换插槽 4：DNS routing response
+          "a0054910320e3a223220b1fa1c0e34135fcbb45c9c7fc0d760f10fd32dc64113" = {
+            order = 2;
+            content = ''
+              upstream(remote) && ip(geoip: cn) -> default
+              fallback: accept
+            '';
+          };
+
+          # 替换插槽 5：节点分组（全地区 + 倍率分层 + 协议分层）
           "64d82e992a388a11ee7d04a2d6efe9d540283c3815d04ac30ed9657dcb12c218" = {
             order = 1;
             content = ''
@@ -110,20 +141,19 @@
             '';
           };
 
-          # 替换插槽 3：高级分流规则
+          # 替换插槽 6：高级分流规则
           "25857630487222bc64740fad3f2560b4fcb6fb5086fa51a933e13f217da62bcb" = {
             order = 2;
             content = ''
               # ==========================================
               # 必须直连的先写
               # ==========================================
-              pname(NetworkManager, systemd-resolve, dnsmasq, aria2c) -> must_direct
+              pname(NetworkManager, systemd-resolve, dnsmasq, aria2c) -> direct(must)
               dip(224.0.0.0/3, 'ff00::/8', geoip:private, geoip:cn) -> direct
-              domain(suffix:lan, suffix:local, suffix:home.arpa) -> direct
               domain(geosite:cn, geosite:microsoft, geosite:apple) -> direct
               domain(suffix:curious.host) -> direct
               domain(full:steamserver.net, geosite:steam@cn) -> direct
-              domain(full:cache.nixos.org, full:curious.cachix.org) -> direct
+              dip(geoip: cn) && !dport(53, 853) -> direct(must)
 
               # ==========================================
               # 临时用一下的写这，优先级高
@@ -133,7 +163,7 @@
               # ==========================================
               # AI 与开发者工具（很多订阅有地区限制）
               # ==========================================
-              domain(geosite:openai, geosite:google, geosite:anthropic, geosite:cloudflare) -> us_group
+              domain(geosite:github, geosite:openai, geosite:google, geosite:anthropic, geosite:cloudflare) -> us_group
 
               # ==========================================
               # 实时交互（强制走高质量/高倍率线路，确保不丢包）
@@ -162,7 +192,7 @@
               # ==========================================
               # 流量消耗大又没太高要求的走低费率组，未命中的也是
               # ==========================================
-              domain(geosite:android, geosite:github, geosite:docker, geosite:youtube) -> low_rate_group
+              domain(geosite:android, geosite:docker, geosite:youtube) -> low_rate_group
               fallback: low_rate_group
             '';
           };
