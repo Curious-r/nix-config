@@ -150,7 +150,6 @@
               # ==========================================
               pname(NetworkManager, systemd-resolve, dnsmasq, aria2c) -> direct(must)
               dip(224.0.0.0/3, 'ff00::/8', geoip:private, geoip:cn) -> direct
-              domain(geosite:cn, geosite:microsoft, geosite:apple) -> direct
               domain(suffix:curious.host) -> direct
               domain(full:steamserver.net, geosite:steam@cn) -> direct
               dip(geoip: cn) && !dport(53, 853) -> direct(must)
@@ -193,6 +192,9 @@
               # 流量消耗大又没太高要求的走低费率组，未命中的也是
               # ==========================================
               domain(geosite:android, geosite:docker, geosite:youtube) -> low_rate_group
+              # 匹配范围太大的兜底直连写在 fallback 之前，防止覆盖掉一些子范围，比如说 microsoft 覆盖 github
+              # 虽然这里使用了 @cn 标记应该不影响了
+              domain(geosite:cn, geosite:microsoft@cn, geosite:apple@cn) -> direct
               fallback: low_rate_group
             '';
           };
