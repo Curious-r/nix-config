@@ -86,7 +86,7 @@ jobs:
 
       # 只拉不推：check 构建的都是 nixpkgs 已有路径，不需要占用自家缓存。
       - name: Configure Cachix
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: curious
           skipPush: true
@@ -240,7 +240,7 @@ jobs:
       # Cachix 侧记得在 Settings > Upstream caches 里把 nix-community 等公共缓存
       # 配成上游，已存在的路径不会重复占用存储。
       - name: Configure Cachix
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: curious
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
