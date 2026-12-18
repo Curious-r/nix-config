@@ -22,9 +22,9 @@
           "b68a2a36b9ff7c18ef6e20ff0cb4ecf368e0c93b5311e2e7c12d3acb154cdcee" = {
             order = 2;
             content = ''
-              default: 'https://223.5.5.5/dns-query?tls_server_name=dns.alidns.com' -> direct
-              remote: 'https://8.8.8.8/dns-query?tls_server_name=dns.google' -> proxy
-              local: 'udp://127.0.0.1:53' -> direct
+              default: 'https://dns.alidns.com/dns-query'
+              remote: 'https://dns.google/dns-query'
+              local: 'udp://127.0.0.1:53'
             '';
           };
 
@@ -146,13 +146,18 @@
             order = 2;
             content = ''
               # ==========================================
-              # 必须直连的先写
+              # 需要尽量前置的规则，比如一些必须要直连的进程
               # ==========================================
               pname(NetworkManager, systemd-resolve, dnsmasq, aria2c) -> direct(must)
+              dip(geoip: cn) && !dport(53, 853) -> direct(must)
+
+              # DNS upstream egress
+              domain(full: dns.alidns.com) -> direct
+              domain(full: dns.google) -> us_group
+
               dip(224.0.0.0/3, 'ff00::/8', geoip:private, geoip:cn) -> direct
               domain(suffix:curious.host) -> direct
               domain(full:steamserver.net, geosite:steam@cn) -> direct
-              dip(geoip: cn) && !dport(53, 853) -> direct(must)
 
               # ==========================================
               # 临时用一下的写这，优先级高
