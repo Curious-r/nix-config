@@ -24,6 +24,9 @@
         8501
         9876
         7881 # LiveKit：ICE-TCP 降级应急视频传输通道
+        25
+        465
+        993
       ];
 
       allowedUDPPorts = [ 39710 ];
