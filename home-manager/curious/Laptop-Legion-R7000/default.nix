@@ -25,7 +25,6 @@
 
     ../common/optional/browser/zen.nix
     ../common/optional/browser/servo.nix
-    ../common/optional/mail-client/aerion.nix
     ../common/optional/video-player/showtime.nix
     ../common/optional/image-viewer/loupe.nix
     ../common/optional/pdf-reader/papers.nix
