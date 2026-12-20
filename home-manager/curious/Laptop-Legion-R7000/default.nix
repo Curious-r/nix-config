@@ -5,7 +5,7 @@
     ../common/optional/nix/substituters/mainland.nix
     ../common/optional/nix/substituters/numtide.nix
     # ../common/optional/nix/substituters/g480.nix
-    ../common/optional/nix/substituters/numtide.nix
+    ../common/optional/nix/substituters/crychic.nix
 
     # XDG ENV
     ../common/optional/xdg-env/basic.nix
