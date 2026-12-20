@@ -21,6 +21,8 @@ in
       };
     };
 
+  crychic = (import "${sources.crychic}" { }).overlays.default;
+
   # This one exposes packages from llm-agents.nix.
   # The upstream overlay requires its flake evaluation context,
   # so we use our local package evaluator with the npins source.

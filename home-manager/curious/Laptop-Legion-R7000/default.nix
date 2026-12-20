@@ -5,6 +5,7 @@
     ../common/optional/nix/substituters/mainland.nix
     ../common/optional/nix/substituters/numtide.nix
     # ../common/optional/nix/substituters/g480.nix
+    ../common/optional/nix/substituters/numtide.nix
 
     # XDG ENV
     ../common/optional/xdg-env/basic.nix
@@ -39,6 +40,7 @@
     ../common/optional/wechat.nix
     ../common/optional/qq.nix
     ../common/optional/piliplus.nix
+    ../common/optional/crychic.nix
 
     ../common/optional/mangohud.nix
 

@@ -13,6 +13,18 @@
       "url": "https://github.com/ccicnce113424/nix-packages/archive/3bb9db23a7d4a051ed73f7489de39185c41c7ead.tar.gz",
       "hash": "sha256-b1rCEUxrM1OpK57rPmm0RmDCeecJerWPLGrK5TQSqx8="
     },
+    "crychic": {
+      "type": "Git",
+      "repository": {
+        "type": "Git",
+        "url": "https://github.com/crychic-dev/crychic.git"
+      },
+      "branch": "beta",
+      "submodules": false,
+      "revision": "4255e48962e8078395dfb2245b3e49cbba126b17",
+      "url": null,
+      "hash": "sha256-4PGv5drRBkYJQvTbgV2zqm4csKhEbIadE0u0jhBpSCE="
+    },
     "curious": {
       "type": "Git",
       "repository": {

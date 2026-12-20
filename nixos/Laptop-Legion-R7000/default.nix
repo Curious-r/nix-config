@@ -9,6 +9,7 @@
   imports = [
     ../common/optional/nix/substituters/mainland.nix
     # ../common/optional/nix/substituters/g480.nix
+    /common/optional/nix/substituters/crychic.nix
     ../common/optional/preservation/curious/desktop.nix
     ../common/optional/boot/plymouth.nix
     ../common/optional/kmscon.nix
