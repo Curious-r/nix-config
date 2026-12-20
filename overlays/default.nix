@@ -1,10 +1,13 @@
+let
+  sources = import ../npins;
+in
 {
-  curious = import "${(import ../npins).curious}/overlay.nix";
+  curious = import "${sources.curious}/overlay.nix";
 
   ccicnce113424 =
     final: _prev:
     let
-      packages = import "${(import ../npins).ccicnce113424}/pkgs" {
+      packages = import "${sources.ccicnce113424}/pkgs" {
         pkgs = final;
       };
     in
@@ -18,24 +21,18 @@
       };
     };
 
-  # This one brings our custom packages from the 'pkgs' directory.
-  # Note: use `final` directly, NOT `final.pkgs`. nixpkgs has a
-  # self-reference `pkgs.pkgs = pkgs` for historical compatibility, so
-  # `final.pkgs` technically works but is an unnecessary indirection.
-  additions =
-    final: _prev:
-    let
-      sources = import ../npins;
-
-      llmAgents = import ../lib/llm-agents.nix {
-        pkgs = final;
-        inherit sources;
-      };
-    in
-    (import ../pkgs final)
-    // {
-      "llm-agents" = llmAgents;
+  # This one exposes packages from llm-agents.nix.
+  # The upstream overlay requires its flake evaluation context,
+  # so we use our local package evaluator with the npins source.
+  llm-agents = final: _prev: {
+    "llm-agents" = import ../lib/llm-agents.nix {
+      pkgs = final;
+      inherit sources;
     };
+  };
+  # This one brings our custom packages from the 'pkgs' directory.
+  # Use `final` directly, not `final.pkgs`.
+  additions = final: _prev: import ../pkgs final;
 
   # This one contains whatever you want to overlay.
   # You can change versions, add patches, set compilation flags, anything really.
