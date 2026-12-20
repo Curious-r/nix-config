@@ -155,6 +155,9 @@
               domain(full: dns.alidns.com) -> direct
               domain(full: dns.google) -> us_group
 
+              # SMTP server-to-server
+              l4proto(tcp) && dport(25) -> direct
+
               dip(224.0.0.0/3, 'ff00::/8', geoip:private, geoip:cn) -> direct
               domain(suffix:curious.host) -> direct
               domain(full:steamserver.net, geosite:steam@cn) -> direct
