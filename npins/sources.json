@@ -19,11 +19,11 @@
         "type": "Git",
         "url": "https://github.com/crychic-dev/crychic.git"
       },
-      "branch": "beta",
+      "branch": "main",
       "submodules": false,
-      "revision": "4255e48962e8078395dfb2245b3e49cbba126b17",
+      "revision": "6f06b85fcedcca0a51e973a657a358bd9298f205",
       "url": null,
-      "hash": "sha256-4PGv5drRBkYJQvTbgV2zqm4csKhEbIadE0u0jhBpSCE="
+      "hash": "sha256-HgkT20lX5G7NpQ82NEaVHYWaKHNUMimrnu23knKpdwo="
     },
     "curious": {
       "type": "Git",
