@@ -21,7 +21,40 @@ in
       };
     };
 
-  crychic = (import "${sources.crychic}").overlays.default;
+  crychic =
+    final: _prev:
+    let
+      pin = sources.crychic;
+      repository = pin.repository;
+
+      gitUrl =
+        if repository.type == "Git" then
+          repository.url
+        else if repository.type == "GitHub" then
+          "https://github.com/${repository.owner}/${repository.repo}.git"
+        else
+          throw "Unsupported Crychic repository type: ${repository.type}";
+
+      base = import "${pin}";
+
+      sourceInfo = builtins.fetchGit {
+        url = gitUrl;
+        ref = pin.branch;
+        rev = pin.revision;
+        submodules = pin.submodules;
+      };
+
+      packages = base.packages.${final.stdenv.hostPlatform.system};
+
+      crychic-unwrapped = packages.crychic-unwrapped.override {
+        inherit sourceInfo;
+      };
+    in
+    {
+      crychic = packages.crychic.override {
+        inherit crychic-unwrapped;
+      };
+    };
 
   # This one exposes packages from llm-agents.nix.
   # The upstream overlay requires its flake evaluation context,

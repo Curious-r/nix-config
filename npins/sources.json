@@ -16,13 +16,14 @@
     "crychic": {
       "type": "Git",
       "repository": {
-        "type": "Git",
-        "url": "https://github.com/crychic-dev/crychic.git"
+        "type": "GitHub",
+        "owner": "crychic-dev",
+        "repo": "crychic"
       },
       "branch": "main",
       "submodules": false,
       "revision": "2b0258d104a13a0b6a40bb3763fa0e5515a684c0",
-      "url": null,
+      "url": "https://github.com/crychic-dev/crychic/archive/2b0258d104a13a0b6a40bb3763fa0e5515a684c0.tar.gz",
       "hash": "sha256-51bZivLY6IIvnQ5FWQpM3hrWV5x5RPVAzglWLkvSy4w="
     },
     "curious": {
