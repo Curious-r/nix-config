@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "1966fb4116305d7152778f61a5a3696dcc6f8c00",
-      "url": "https://github.com/crychic-dev/crychic/archive/1966fb4116305d7152778f61a5a3696dcc6f8c00.tar.gz",
-      "hash": "sha256-JL95Fb0FpS5ypriWThtyiRzA62n+jmBXLSInE5j6ZWk="
+      "revision": "35290a2be66888885722a277cebe9c1d9f5383c6",
+      "url": "https://github.com/crychic-dev/crychic/archive/35290a2be66888885722a277cebe9c1d9f5383c6.tar.gz",
+      "hash": "sha256-jMW0XZVikotBUAproqSpmvh1eQIBU4DPlyPXHDApQ1E="
     },
     "curious": {
       "type": "Git",
