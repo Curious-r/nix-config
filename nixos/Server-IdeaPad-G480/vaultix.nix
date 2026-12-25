@@ -24,7 +24,7 @@
             content = ''
               default: 'https://dns.alidns.com/dns-query'
               remote: 'https://dns.google/dns-query'
-              local: 'udp://127.0.0.1:53'
+              local: 'udp://127.0.0.53:53'
             '';
           };
 
