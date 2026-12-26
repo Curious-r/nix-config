@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "57517bfbc488c75c568fe340be0a03704c0c161c",
-      "url": "https://github.com/ccicnce113424/nix-packages/archive/57517bfbc488c75c568fe340be0a03704c0c161c.tar.gz",
-      "hash": "sha256-6diJdR9Swe27irZOv8e0IzUO9jGStBIIXjxylYAtCt0="
+      "revision": "56baad1b0f83df81ea0ec4b78c7d0825f9e05e1b",
+      "url": "https://github.com/ccicnce113424/nix-packages/archive/56baad1b0f83df81ea0ec4b78c7d0825f9e05e1b.tar.gz",
+      "hash": "sha256-42ETMkpqv3ofuRCvrQQSPtF1ZbE/nLaOiZlLPxEX29Y="
     },
     "crychic": {
       "type": "Git",
@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "04f371a7ae5329168a3d025b2e8d6230af2c690e",
-      "url": "https://github.com/crychic-dev/crychic/archive/04f371a7ae5329168a3d025b2e8d6230af2c690e.tar.gz",
-      "hash": "sha256-BS3BVm7gKPQbFHgpbHKGpBcVjP07C+Uod1ZwDs03dng="
+      "revision": "ffb674c9563832d3ee5ada50f6cd467bcb7c3ce2",
+      "url": "https://github.com/crychic-dev/crychic/archive/ffb674c9563832d3ee5ada50f6cd467bcb7c3ce2.tar.gz",
+      "hash": "sha256-bl7XYufCVsvqnmYgc0sEINIAvbjGwhsUnYJB9QrvYGY="
     },
     "curious": {
       "type": "Git",
@@ -35,9 +35,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "c4000e16a8cc4eef59a98d1643d7d123faa02147",
-      "url": "https://github.com/Curious-r/nix-packages/archive/c4000e16a8cc4eef59a98d1643d7d123faa02147.tar.gz",
-      "hash": "sha256-os5+S1dfMLnVdBI6Ol/REOyLhxGKg/UOgJgf7mfiCHc="
+      "revision": "2e0a1f5233c08ed07f2b6f0b54d4d02c3b67676a",
+      "url": "https://github.com/Curious-r/nix-packages/archive/2e0a1f5233c08ed07f2b6f0b54d4d02c3b67676a.tar.gz",
+      "hash": "sha256-nU7Pd1/9QtVWZbCjAeB4/BoILovr4xkwbYzm4kOX/Xs="
     },
     "disko": {
       "type": "Git",
@@ -48,9 +48,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "2e99380b326b8007a24c3ab27551a9de8c652e1c",
-      "url": "https://github.com/nix-community/disko/archive/2e99380b326b8007a24c3ab27551a9de8c652e1c.tar.gz",
-      "hash": "sha256-XwF3dhY89Ztg4EbR8qpMmMKSh+DkQxdv7xvbB/QtM/w="
+      "revision": "8eca3aab851775a085ffac33064f23d25af1ae5d",
+      "url": "https://github.com/nix-community/disko/archive/8eca3aab851775a085ffac33064f23d25af1ae5d.tar.gz",
+      "hash": "sha256-QAeC6HlmUwsCD/99BMtaN+iAP7cKx+dgJThEjwyKbn0="
     },
     "dux-plugin-registry": {
       "type": "Git",
@@ -61,9 +61,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "0a5a7a7ce5f8383c764d6315daf310fc1b67fba6",
-      "url": "https://github.com/duxlabs-dev/dux-plugin-registry/archive/0a5a7a7ce5f8383c764d6315daf310fc1b67fba6.tar.gz",
-      "hash": "sha256-XQOSg1A8a+fv1eOfhexwBqr7HuTgVmXPVfqb8/KH2hc="
+      "revision": "aa94e95ae4472095dd74211c76b2bac066acc5fa",
+      "url": "https://github.com/duxlabs-dev/dux-plugin-registry/archive/aa94e95ae4472095dd74211c76b2bac066acc5fa.tar.gz",
+      "hash": "sha256-FmtxegQSdT8rxAdkFipZ4zLLGO2V68rT80SQ6ezYgOs="
     },
     "home-manager": {
       "type": "Git",
@@ -74,9 +74,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "46141248e1f027240150fe3c140c25ec66523efa",
-      "url": "https://github.com/nix-community/home-manager/archive/46141248e1f027240150fe3c140c25ec66523efa.tar.gz",
-      "hash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY="
+      "revision": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
+      "url": "https://github.com/nix-community/home-manager/archive/92be9b8251824b857fdc27ace1b413b00a3a53d3.tar.gz",
+      "hash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI="
     },
     "lanzaboote": {
       "type": "GitRelease",
@@ -103,9 +103,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ba4eb6dca862e9fb2bbf1aaeaa28289cdee6dbaa",
-      "url": "https://github.com/numtide/llm-agents.nix/archive/ba4eb6dca862e9fb2bbf1aaeaa28289cdee6dbaa.tar.gz",
-      "hash": "sha256-yU2xlJ2rlwHY1erG2Qbt0iKq0lv/TW9/jiAvmA0sEvw="
+      "revision": "cf1d4ae3c3f26279ae2cd4029f3e6d12bd70329b",
+      "url": "https://github.com/numtide/llm-agents.nix/archive/cf1d4ae3c3f26279ae2cd4029f3e6d12bd70329b.tar.gz",
+      "hash": "sha256-A2Es/buLEWDnLe0tH9He+GGsDXQA98tbVgv5fDJ8MdE="
     },
     "nix-on-droid": {
       "type": "Git",
@@ -129,9 +129,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "aad6797258890a23f1199530403b552d09c75ac6",
-      "url": "https://github.com/NixOS/nixos-hardware/archive/aad6797258890a23f1199530403b552d09c75ac6.tar.gz",
-      "hash": "sha256-xjuiIqhOLyxfK163UxnnctDbedzKKRkDQzD9FY74Fig="
+      "revision": "d53962be76d4a0852b24401eb6c65904cfb3b7fb",
+      "url": "https://github.com/NixOS/nixos-hardware/archive/d53962be76d4a0852b24401eb6c65904cfb3b7fb.tar.gz",
+      "hash": "sha256-NdaCwYweILoRB5oQ0moIzKQt8jEG8iz5RITKekndzqk="
     },
     "nixpkgs": {
       "type": "Git",
@@ -142,9 +142,9 @@
       },
       "branch": "nixos-unstable",
       "submodules": false,
-      "revision": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-      "url": "https://github.com/nixos/nixpkgs/archive/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6.tar.gz",
-      "hash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE="
+      "revision": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+      "url": "https://github.com/nixos/nixpkgs/archive/0a961f2ba865a8881a7689536f72d7a37a9b0c9b.tar.gz",
+      "hash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs="
     },
     "pam-fido-remote": {
       "type": "GitRelease",
@@ -185,9 +185,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d502151ecd94370efe70190d888b8c593a3c833b",
-      "url": "https://github.com/milieuim/vaultix/archive/d502151ecd94370efe70190d888b8c593a3c833b.tar.gz",
-      "hash": "sha256-4k7iLW6U8MqARDHB1jB3sTL++7+ECdwLxxr7ccDhcJI="
+      "revision": "b84ea2cc3d3b79202f74f438c9965a73a997feb0",
+      "url": "https://github.com/milieuim/vaultix/archive/b84ea2cc3d3b79202f74f438c9965a73a997feb0.tar.gz",
+      "hash": "sha256-V9bCVhFB4OBs7DmSUSl0iVBIS8upR/0BI+XRsGPSIBg="
     }
   },
   "version": 8
